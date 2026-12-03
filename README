@@ -14,3 +14,5 @@ optional
 The packer generates a copy of the packed file which has a static filename
 This could be useful for providing the css-file for external services.
 path: example.com/var/cache/public/<siteaccess_name>_packed.css
+
+**Official status:** Official Community Project for Exponential 6. Usable with Exponential 6 after review; not yet in the App Store.
